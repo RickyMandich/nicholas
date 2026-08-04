@@ -22,13 +22,13 @@
 ⭐⭐⭐⭐⭐
 
 Da sapere
-- [] definizione
-- [] armature
-- [] dielettrico
-- [] simbolo
-- [] come funziona
-- [] carica
-- [] scarica
+- [X] definizione
+- [X] armature
+- [X] dielettrico
+- [X] simbolo
+- [X] come funziona
+- [X] carica
+- [X] scarica
 
 ---
 
@@ -45,10 +45,10 @@ Da sapere
 
 Da sapere
 
-- [] campo elettrico
-- [] polarizzazione
-- [] rigidità dielettrica
-- [] scarica disruptiva
+- [X] campo elettrico
+- [X] polarizzazione
+- [X] rigidità dielettrica
+- [X] scarica disruptiva
 
 ---
 
@@ -65,10 +65,10 @@ Da sapere
 
 Da sapere
 
-- [] elettrolitici
-- [] tantalio
-- [] supercondensatori
-- [] ceramici
+- [X] elettrolitici alluminio
+- [X] elettrolitici tantalio
+- [X] supercondensatori
+- [X] ceramici
 
 ---
 
@@ -85,11 +85,11 @@ Da sapere
 
 Da sapere
 
-- [] filtri
-- [] alimentatori
-- [] flash
-- [] reset RC
-- [] sensori capacitivi
+- [X] filtri
+- [X] alimentatori
+- [X] flash
+- [X] reset RC
+- [X] sensori capacitivi
 
 ---
 
@@ -108,10 +108,10 @@ Da sapere
 
 Da sapere
 
-- [] definizione
-- [] formula C = Q/V
-- [] Farad
-- [] multipli e sottomultipli
+- [X] definizione
+- [X] formula C = Q/V
+- [X] Farad
+- [X] multipli e sottomultipli
 
 ---
 
