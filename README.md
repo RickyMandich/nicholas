@@ -27,9 +27,9 @@
 |matematica|2026 08 04 martedì|14 00|16 00|2|26|Arrivato|
 |matematica|2026 08 10 lunedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 |matematica|2026 08 13 giovedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
-|matematica|2026 08 17 lunedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
+|telecomunicazioni|2026 08 17 lunedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 |matematica|2026 08 19 mercoledì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
-|matematica|2026 08 21 venerdì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
+|telecomunicazioni|2026 08 21 venerdì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 
 ## argomenti da recuperare
 ```
