@@ -25,8 +25,8 @@
 |matematica|2026 07 28 martedì|15 00|17 00|2|26|Arrivato|
 |matematica|2026 07 30 giovedì|15 00|17 00|2|26|Arrivato|
 |telecomunicazioni|2026 08 04 martedì|14 00|16 00|2|26|Arrivato|
-|matematica|2026 08 11 martedì|15 00|17 00|2|26|Non Arrivato|
-|matematica|2026 08 13 giovedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
+|matematica|2026 08 11 martedì|15 00|17 00|2|26|Arrivato|
+|matematica|2026 08 13 giovedì|15 00|17 00|2|26|Non Arrivato|
 |telecomunicazioni|2026 08 17 lunedì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 |matematica|2026 08 19 mercoledì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 |telecomunicazioni|2026 08 21 venerdì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
@@ -45,7 +45,10 @@ L'alunno ha manifestato frequenti cali di attenzione e marcati segnali di affati
         - [X] angoli notevoli e loro associati
         - [X] formule goniometriche
         - [X] equazioni e disequazioni goniometriche.
-    - [] Trigonometria: Risoluzione dei triangoli, teoremi dei seni e del coseno, e relative applicazioni di trigonometria.
+    - [X] Trigonometria:
+        - [X] Risoluzione dei triangoli
+        - [X] teorema dei seni
+        - [X] teorema del coseno
 
 # riferimenti utili
 - link per mingw:  https://github.com/RickyMandich/corso_base_programmazione/blob/main/mingw.exe
