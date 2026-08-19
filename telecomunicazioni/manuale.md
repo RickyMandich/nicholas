@@ -225,6 +225,14 @@ Durante la carica aumenta la tensione e diminuisce la corrente.
 
 Durante la scarica restituisce l'energia accumulata.
 
+### Tipologie di condensatori
+
+| Tipo                           | Polarizzato? |        Capacità tipica | Punto forte                                            |
+| ------------------------------ | ------------ | ---------------------: | ------------------------------------------------------ |
+| **Elettrolitico in alluminio** | Sì           |  da 1 μF a >100.000 μF | Capacità molto elevata                                 |
+| **Elettrolitico al tantalio**  | Sì           |         fino a ~470 μF | Piccolo, stabile, buono alle alte frequenze            |
+| **Supercondensatore**          | Sì*          |            decine di F | Capacità enorme, carica/scarica rapida                 |
+| **Ceramico**                   | No           | generalmente più bassa | Robustezza, alte frequenze, diverse tensioni di lavoro |
 
 
 ## Parte 2: Capacità ed Energia
