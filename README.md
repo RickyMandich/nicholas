@@ -27,8 +27,8 @@
 |telecomunicazioni|2026 08 04 martedì|14 00|16 00|2|26|Arrivato|
 |matematica|2026 08 11 martedì|15 00|17 00|2|26|Arrivato|
 |matematica|2026 08 13 giovedì|15 00|17 00|2|26|Arrivato|
-|telecomunicazioni|2026 08 17 lunedì|15 00|17 00|2|26|Non Arrivato|
-|matematica|2026 08 19 mercoledì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
+|matematica|2026 08 17 lunedì|15 00|17 00|2|26|Arrivato|
+|telecomunicazioni|2026 08 19 mercoledì|15 00|17 00|2|26|Non Arrivato|
 |telecomunicazioni|2026 08 21 venerdì|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 |matematica|2026 08 22 sabato|15 00|17 00|2|26|Lezione Non Ancora Svolta|
 
