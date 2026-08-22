@@ -30,7 +30,7 @@
 |matematica|2026 08 17 lunedì|15 00|17 00|2|26|Arrivato|
 |telecomunicazioni|2026 08 19 mercoledì|15 00|17 00|2|26|Non Arrivato|
 |matematica|2026 08 21 venerdì|15 00|17 00|2|26|Non Arrivato|
-|telecomunicazioni|2026 08 22 sabato|15 00|17 00|2|26|Lezione Non Ancora Svolta|
+|telecomunicazioni|2026 08 22 sabato|15 00|17 00|2|26|Non Arrivato|
 
 ## argomenti da recuperare
 ```
