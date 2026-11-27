@@ -1,4 +1,5 @@
-# pagamenti e lezioni durante l'anno
+# terza (2025-2026)
+## pagamenti e lezioni durante l'anno
 |materia|giorno|dalle|alle|ore totali|tot € (13€/h)|stato pagamento|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |informatica|2025 12 06 sabato|15 30|17 30|2|26|Arrivato|
@@ -14,7 +15,7 @@
 |informatica|2026 04 18 sabato|10 00|12 00|2|26|Arrivato|
 |informatica|2026 05 02 sabato|10 00|12 00|2|26|In Arrivo|
 
-# pagamenti e lezioni durante l'estate
+## pagamenti e lezioni durante l'estate
 |materia|giorno|dalle|alle|ore totali|tot € (13€/h)|stato pagamento|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |matematica|2026 07 14 martedì|15 00|17 00|2|26|Arrivato|
@@ -28,27 +29,22 @@
 |matematica|2026 08 11 martedì|15 00|17 00|2|26|Arrivato|
 |matematica|2026 08 13 giovedì|15 00|17 00|2|26|Arrivato|
 |matematica|2026 08 17 lunedì|15 00|17 00|2|26|Arrivato|
-|telecomunicazioni|2026 08 19 mercoledì|15 00|17 00|2|26|Non Arrivato|
-|matematica|2026 08 21 venerdì|15 00|17 00|2|26|Non Arrivato|
-|telecomunicazioni|2026 08 22 sabato|15 00|17 00|2|26|Non Arrivato|
+|telecomunicazioni|2026 08 19 mercoledì|15 00|17 00|2|26|Arrivato|
+|matematica|2026 08 21 venerdì|15 00|17 00|2|26|Arrivato|
+|telecomunicazioni|2026 08 22 sabato|15 00|17 00|2|26|Arrivato|
 
-## argomenti da recuperare
-```
-L'alunno ha manifestato frequenti cali di attenzione e marcati segnali di affaticamento sia mentale sia fisico durante le lezioni, mostrando forti difficoltà a mantenere la concentrazione e a svolgere regolarmente le attività e gli esercizi proposti, anche utilizzando gli strumenti compensativi previsti.Di conseguenza, lo studente non ha raggiunto gli obiettivi minimi della disciplina, presentando carenze significative sia nelle conoscenze teoriche sia nelle competenze operative fondamentali. Tutti questi aspetti e le costanti incertezze nel calcolo e nell'applicazione delle formule, nonostante l'utilizzo degli strumenti compensativi, hanno di conseguenza condizionato l'esito delle prove. Si rende necessario un consolidamento del metodo di studio e una partecipazione più costante fin dall'inizio del prossimo anno scolastico.Argomenti da recuperare: Modulo 1 - Goniometria: Angoli, loro misura e conversione; definizione e significato geometrico delle funzioni goniometriche (sin(x)), (cos(x)) e (tan(x)); cenni sulle funzioni goniometriche inverse; angoli notevoli e loro associati; formule goniometriche; equazioni e disequazioni goniometriche.Trigonometria: Risoluzione dei triangoli, teoremi dei seni e del coseno, e relative applicazioni di trigonometria.
-```
-- Modulo 1
-    - [X] Goniometria:
-        - [X] Angoli
-        - [X] la loro misura e conversione
-        - [X] definizione e significato geometrico delle funzioni goniometriche (sin(x), cos(x) e tan(x))
-        - [X] cenni sulle funzioni goniometriche inverse (sin(x), cos(x) e tan(x))
-        - [X] angoli notevoli e loro associati
-        - [X] formule goniometriche
-        - [X] equazioni e disequazioni goniometriche.
-    - [X] Trigonometria:
-        - [X] Risoluzione dei triangoli
-        - [X] teorema dei seni
-        - [X] teorema del coseno
+# quarta (2026-2027)
+
+## pagamenti e lezioni durante l'anno
+|matematica|2026 11 27 venerdì|17 30|18 30|1|13|Non Arrivato|
+|matematica|2026 12 03 giovedì|16 30|18 00|1|13|Lezione non ancora svolta|
+|matematica|2026 12 10 giovedì|16 30|18 00|1|13|Lezione non ancora svolta|
+|matematica|2026 12 16 mercoledì|16 30|18 00|1|13|Lezione non ancora svolta|
+
+## argomenti 1q 4
+- eq/diseq irrazionali
+- valore assoluto applicato a eq/diseq
+- concetto di funzione
 
 # riferimenti utili
 - link per mingw:  https://github.com/RickyMandich/corso_base_programmazione/blob/main/mingw.exe
