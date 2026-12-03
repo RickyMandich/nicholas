@@ -36,10 +36,10 @@
 # quarta (2026-2027)
 
 ## pagamenti e lezioni durante l'anno
-|matematica|2026 11 27 venerdì|17 30|18 30|1|13|Non Arrivato|
-|matematica|2026 12 03 giovedì|16 30|18 00|1|13|Lezione non ancora svolta|
-|matematica|2026 12 10 giovedì|16 30|18 00|1|13|Lezione non ancora svolta|
-|matematica|2026 12 16 mercoledì|16 30|18 00|1|13|Lezione non ancora svolta|
+|matematica|2026 11 27 venerdì|17 30|18 30|1|13|Arrivato|
+|matematica|2026 12 03 giovedì|16 30|18 00|1.5|19.5|Non Arrivato|
+|matematica|2026 12 10 giovedì|16 30|18 00|1.5|19.5|Lezione non ancora svolta|
+|matematica|2026 12 16 mercoledì|16 30|18 00|1.5|19.5|Lezione non ancora svolta|
 
 ## argomenti 1q 4
 - eq/diseq irrazionali
